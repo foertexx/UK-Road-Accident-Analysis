@@ -1,2 +1,8 @@
-*.pbix
-*.csv
+Data/Data_Raw/
+Data/Data_cleaned/
+__pycache__/
+*.pyc
+.venv/
+venv/Dashboard/*.pbix
+
+Dashboard/*.pbix
